@@ -11,6 +11,7 @@ import gc
 import getpass
 import importlib.util
 import json
+import math
 import os
 import subprocess
 import sys
@@ -35,6 +36,16 @@ def first_prompt():
     src = pd.read_csv(PROMPT_PATH)
     assert len(src) == 200 and str(src.loc[0, "__prompt_text"]).strip()
     return src.loc[0, ["__prompt_id", "__prompt_text", "dataset"]].to_dict()
+
+
+def lora_smoke_example_count(training):
+    """One epoch with one optimizer update after the first warmup step."""
+    examples = (2 * int(training["gradient_accumulation_steps"])
+                * int(training["per_device_train_batch_size"]))
+    warmup_steps = math.ceil(float(training["warmup_ratio"]) * 2)
+    if warmup_steps != 1:
+        raise ValueError("LoRA smoke requires one warmup and one updating step")
+    return examples
 
 
 def api_generation(run_dir, row):
@@ -91,12 +102,7 @@ def lora_one_epoch_and_generation(run_dir, row):
     sample_cfg = json.loads(json.dumps(cfg))
     # Keep the frozen optimizer and schedule. A single optimizer step uses
     # learning rate zero when warmup_ratio > 0, so train through a second step.
-    tr = cfg["training"]
-    train_examples = (2 * int(tr["gradient_accumulation_steps"])
-                      * int(tr["per_device_train_batch_size"]))
-    optimizer_steps = train_examples // (
-        int(tr["gradient_accumulation_steps"]) * int(tr["per_device_train_batch_size"]))
-    assert optimizer_steps == 2 and 0 < tr["warmup_ratio"] * optimizer_steps <= 1
+    train_examples = lora_smoke_example_count(cfg["training"])
     sample_cfg["training"]["max_examples_per_direction"] = train_examples
     work = run_dir / "lora"
     samples = []
