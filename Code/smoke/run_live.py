@@ -89,10 +89,14 @@ def lora_one_epoch_and_generation(run_dir, row):
     model_id = cfg["models"][family]["model_id"]
     dataset = "gsm8k"
     sample_cfg = json.loads(json.dumps(cfg))
-    # Keep the frozen accumulation setting and supply exactly one full
-    # optimizer step of examples. One example with accumulation=16 can save
-    # an effectively untrained adapter in some Trainer/runtime combinations.
-    train_examples = int(cfg["training"]["gradient_accumulation_steps"])
+    # Keep the frozen optimizer and schedule. A single optimizer step uses
+    # learning rate zero when warmup_ratio > 0, so train through a second step.
+    tr = cfg["training"]
+    train_examples = (2 * int(tr["gradient_accumulation_steps"])
+                      * int(tr["per_device_train_batch_size"]))
+    optimizer_steps = train_examples // (
+        int(tr["gradient_accumulation_steps"]) * int(tr["per_device_train_batch_size"]))
+    assert optimizer_steps == 2 and 0 < tr["warmup_ratio"] * optimizer_steps <= 1
     sample_cfg["training"]["max_examples_per_direction"] = train_examples
     work = run_dir / "lora"
     samples = []
