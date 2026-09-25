@@ -191,5 +191,103 @@
   "openrouter_base_url": "https://openrouter.ai/api/v1",
   "openrouter_paraphrase_model": "openai/gpt-4o-mini-2024-07-18",
   "openrouter_embedding_model": "openai/text-embedding-3-small",
-  "input_root": "Data/generation_outputs"
+  "input_root": "Data/generation_outputs",
+  "model_output_paths": {
+    "meta-llama/llama-3.1-8b-instruct": {
+      "D1": "Data/generation_outputs/D1/D1__meta-llama_llama-3.1-8b-instruct.csv",
+      "D2": "Data/generation_outputs/D2/D2__meta-llama_llama-3.1-8b-instruct.csv",
+      "D3": "Data/generation_outputs/D3/D3__meta-llama_llama-3.1-8b-instruct.csv",
+      "D4": "Data/generation_outputs/D4/D4__meta-llama_llama-3.1-8b-instruct.csv"
+    },
+    "meta-llama/llama-3.1-70b-instruct": {
+      "D1": "Data/generation_outputs/D1/D1__meta-llama_llama-3.1-70b-instruct.csv",
+      "D2": "Data/generation_outputs/D2/D2__meta-llama_llama-3.1-70b-instruct.csv",
+      "D3": "Data/generation_outputs/D3/D3__meta-llama_llama-3.1-70b-instruct.csv",
+      "D4": "Data/generation_outputs/D4/D4__meta-llama_llama-3.1-70b-instruct.csv"
+    },
+    "meta-llama/llama-3.3-70b-instruct": {
+      "D1": "Data/generation_outputs/D1/D1__meta-llama_llama-3.3-70b-instruct.csv",
+      "D2": "Data/generation_outputs/D2/D2__meta-llama_llama-3.3-70b-instruct.csv",
+      "D3": "Data/generation_outputs/D3/D3__meta-llama_llama-3.3-70b-instruct.csv",
+      "D4": "Data/generation_outputs/D4/D4__meta-llama_llama-3.3-70b-instruct.csv"
+    },
+    "meta-llama/llama-4-maverick": {
+      "D1": "Data/generation_outputs/D1/D1__meta-llama_llama-4-maverick.csv",
+      "D2": "Data/generation_outputs/D2/D2__meta-llama_llama-4-maverick.csv",
+      "D3": "Data/generation_outputs/D3/D3__meta-llama_llama-4-maverick.csv",
+      "D4": "Data/generation_outputs/D4/D4__meta-llama_llama-4-maverick.csv"
+    },
+    "qwen/qwen3-8b": {
+      "D1": "Data/generation_outputs/D1/D1__qwen_qwen3-8b.csv",
+      "D2": "Data/generation_outputs/D2/D2__qwen_qwen3-8b.csv",
+      "D3": "Data/generation_outputs/D3/D3__qwen_qwen3-8b.csv",
+      "D4": "Data/generation_outputs/D4/D4__qwen_qwen3-8b.csv"
+    },
+    "qwen/qwen3-14b": {
+      "D1": "Data/generation_outputs/D1/D1__qwen_qwen3-14b.csv",
+      "D2": "Data/generation_outputs/D2/D2__qwen_qwen3-14b.csv",
+      "D3": "Data/generation_outputs/D3/D3__qwen_qwen3-14b.csv",
+      "D4": "Data/generation_outputs/D4/D4__qwen_qwen3-14b.csv"
+    },
+    "qwen/qwen3-32b": {
+      "D1": "Data/generation_outputs/D1/D1__qwen_qwen3-32b.csv",
+      "D2": "Data/generation_outputs/D2/D2__qwen_qwen3-32b.csv",
+      "D3": "Data/generation_outputs/D3/D3__qwen_qwen3-32b.csv",
+      "D4": "Data/generation_outputs/D4/D4__qwen_qwen3-32b.csv"
+    },
+    "mistralai/mistral-small-24b-instruct-2501": {
+      "D1": "Data/generation_outputs/D1/D1__mistralai_mistral-small-24b-instruct-2501.csv",
+      "D2": "Data/generation_outputs/D2/D2__mistralai_mistral-small-24b-instruct-2501.csv",
+      "D3": "Data/generation_outputs/D3/D3__mistralai_mistral-small-24b-instruct-2501.csv",
+      "D4": "Data/generation_outputs/D4/D4__mistralai_mistral-small-24b-instruct-2501.csv"
+    },
+    "mistralai/mistral-small-3.2-24b-instruct": {
+      "D1": "Data/generation_outputs/D1/D1__mistralai_mistral-small-3.2-24b-instruct.csv",
+      "D2": "Data/generation_outputs/D2/D2__mistralai_mistral-small-3.2-24b-instruct.csv",
+      "D3": "Data/generation_outputs/D3/D3__mistralai_mistral-small-3.2-24b-instruct.csv",
+      "D4": "Data/generation_outputs/D4/D4__mistralai_mistral-small-3.2-24b-instruct.csv"
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "D1": "Data/generation_outputs/D1/D1__google_gemma-4-26b-a4b-it.csv",
+      "D2": "Data/generation_outputs/D2/D2__google_gemma-4-26b-a4b-it.csv",
+      "D3": "Data/generation_outputs/D3/D3__google_gemma-4-26b-a4b-it.csv",
+      "D4": "Data/generation_outputs/D4/D4__google_gemma-4-26b-a4b-it.csv"
+    },
+    "google/gemma-4-31b-it": {
+      "D1": "Data/generation_outputs/D1/D1__google_gemma-4-31b-it.csv",
+      "D2": "Data/generation_outputs/D2/D2__google_gemma-4-31b-it.csv",
+      "D3": "Data/generation_outputs/D3/D3__google_gemma-4-31b-it.csv",
+      "D4": "Data/generation_outputs/D4/D4__google_gemma-4-31b-it.csv"
+    },
+    "deepseek/deepseek-v4-flash": {
+      "D1": "Data/generation_outputs/D1/D1__deepseek_deepseek-v4-flash.csv",
+      "D2": "Data/generation_outputs/D2/D2__deepseek_deepseek-v4-flash.csv",
+      "D3": "Data/generation_outputs/D3/D3__deepseek_deepseek-v4-flash.csv",
+      "D4": "Data/generation_outputs/D4/D4__deepseek_deepseek-v4-flash.csv"
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "D1": "Data/generation_outputs/D1/D1__deepseek_deepseek-v4-flash-0731.csv",
+      "D2": "Data/generation_outputs/D2/D2__deepseek_deepseek-v4-flash-0731.csv",
+      "D3": "Data/generation_outputs/D3/D3__deepseek_deepseek-v4-flash-0731.csv",
+      "D4": "Data/generation_outputs/D4/D4__deepseek_deepseek-v4-flash-0731.csv"
+    },
+    "anthropic/claude-haiku-4.5": {
+      "D1": "Data/generation_outputs/D1/D1__anthropic_claude-haiku-4.5.csv",
+      "D2": "Data/generation_outputs/D2/D2__anthropic_claude-haiku-4.5.csv",
+      "D3": "Data/generation_outputs/D3/D3__anthropic_claude-haiku-4.5.csv",
+      "D4": "Data/generation_outputs/D4/D4__anthropic_claude-haiku-4.5.csv"
+    },
+    "google/gemini-2.5-flash": {
+      "D1": "Data/generation_outputs/D1/D1__google_gemini-2.5-flash.csv",
+      "D2": "Data/generation_outputs/D2/D2__google_gemini-2.5-flash.csv",
+      "D3": "Data/generation_outputs/D3/D3__google_gemini-2.5-flash.csv",
+      "D4": "Data/generation_outputs/D4/D4__google_gemini-2.5-flash.csv"
+    },
+    "openai/gpt-4.1": {
+      "D1": "Data/generation_outputs/D1/D1__openai_gpt-4.1.csv",
+      "D2": "Data/generation_outputs/D2/D2__openai_gpt-4.1.csv",
+      "D3": "Data/generation_outputs/D3/D3__openai_gpt-4.1.csv",
+      "D4": "Data/generation_outputs/D4/D4__openai_gpt-4.1.csv"
+    }
+  }
 }

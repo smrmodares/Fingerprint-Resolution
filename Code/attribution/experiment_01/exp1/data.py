@@ -31,6 +31,11 @@ def load_prompts(repo:Path,cfg):
     return out
 
 def output_path(repo:Path,ds:str,model:str,cfg):
+    configured=(cfg.get("model_output_paths") or {}).get(model,{}).get(ds)
+    if configured:
+        path=(repo/configured).resolve()
+        if not path.is_relative_to(repo.resolve()): raise ValueError("Output path must remain inside repository")
+        return path
     exact=repo/"Data"/"generation_outputs"/ds/f"{ds}__{model_slug(model)}.csv"
     if exact.exists(): return exact
     alias=(cfg.get("legacy_aliases") or {}).get(model)
