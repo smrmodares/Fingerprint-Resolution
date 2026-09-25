@@ -7,7 +7,7 @@ Code and experiment layout accompanying the ICLR submission. The classification 
 | Location | Contents |
 | --- | --- |
 | `Data/prompts/D1.csv` … `D4.csv` | Canonical prompt lists (`__prompt_id`, `__prompt_text`, `dataset`) |
-| `Data/generation_outputs/D1` … `D4` | Canonical OpenRouter outputs for the 16 tested model tags |
+| `Data/generation_outputs/D1` … `D4` | The 16 canonical model tags plus three completed within-family extension models |
 | `Data/teacher_student_outputs/D1` … `D4` | Six local teacher/student models |
 | `Data/lora_controlled_outputs/D1` … `D4` | Llama and Qwen, GSM8K and MATH adapters, strengths 0, .05, .10, .20, .40, .60, .80, 1 |
 | `Code/api_generation` | OpenRouter generation campaign and config |
@@ -16,7 +16,7 @@ Code and experiment layout accompanying the ICLR submission. The classification 
 | `Code/teacher_student` | Local model generation |
 | `Results` | Existing Experiment 1 v2 aggregate results |
 
-The four prompt lists, 216 generated-output CSVs, and canonical raw embedding files are copied byte-for-byte from the source project. Their Git blob hashes were checked after transfer. Model-generated text may itself contain contact details or key-shaped strings; those strings are part of the unmodified outputs.
+The four prompt lists, original 216 generated-output CSVs, canonical raw embedding files, and 12 additional within-family output CSVs with their response embeddings are copied byte-for-byte from the source project. Their Git blob hashes were checked after transfer. See [`Data/within_family_extension/`](Data/within_family_extension/README.md) for the three added models, separate prompt-embedding copies, and the all-pending Gemini Pro records. Model-generated text may itself contain contact details or key-shaped strings; those strings are part of the unmodified outputs.
 
 ## Protocol
 
