@@ -46,16 +46,17 @@ four phases run independently and record PASS/FAIL in
 | Phase | Live work |
 | --- | --- |
 | `offline` | The mock and five-fold checks above. |
-| `lora` | One Qwen3-8B adapter, one synthetic training example, **one epoch**, then one adapter generation and scaling sanity check. |
+| `lora` | One Qwen3-8B adapter, 16 short synthetic training examples (one full gradient-accumulation step), **one epoch**, then one adapter generation and scaling sanity check. |
 | `teacher` | One Gemma-2-2B student generation through the original local generator. |
 | `api` | One GPT-4.1 generation through the original campaign's request and CSV checkpoint functions, with original temperature 1, top-p .9 and max tokens 2048. |
 
 Run a phase separately with `--phase offline`, `lora`, `teacher`, or `api`.
 The LoRA training and both local generations use the source project's model
 identifiers and training/generation settings. Only the **number of examples**
-is reduced for the smoke run. The API phase issues one paid completion request
+is reduced for the smoke run. The LoRA phase records the adapter's training
+loss and weight-change norms in `adapter_metrics.json`; a zero learned delta
+fails before the model is reloaded. The API phase issues one paid completion request
 after a metadata lookup, and reports its returned cost. If it fails, subsequent
 phases still report independently. Outputs remain under ignored `runs/`; no
 production CSVs or experiment results are overwritten. The full eight-view
 campaign, all 16 models and all datasets remain a separate reproduction run.
-

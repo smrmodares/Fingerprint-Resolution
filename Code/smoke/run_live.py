@@ -89,23 +89,43 @@ def lora_one_epoch_and_generation(run_dir, row):
     model_id = cfg["models"][family]["model_id"]
     dataset = "gsm8k"
     sample_cfg = json.loads(json.dumps(cfg))
-    sample_cfg["training"]["max_examples_per_direction"] = 1  # Test size only.
+    # Keep the frozen accumulation setting and supply exactly one full
+    # optimizer step of examples. One example with accumulation=16 can save
+    # an effectively untrained adapter in some Trainer/runtime combinations.
+    train_examples = int(cfg["training"]["gradient_accumulation_steps"])
+    sample_cfg["training"]["max_examples_per_direction"] = train_examples
     work = run_dir / "lora"
-    sample = {"prompt": "A box has 12 pencils. Four are removed. How many remain? Explain.",
-              "response": "Start with twelve pencils. Remove four pencils, leaving eight. "
-                          "The calculation is twelve minus four equals eight pencils."}
+    samples = []
+    for i in range(train_examples):
+        start, removed = 20 + i, 2 + i % 5
+        remain = start - removed
+        samples.append({
+            "prompt": f"A box has {start} pencils. {removed} are removed. How many remain? Explain.",
+            "response": f"Begin with {start} pencils and take away {removed}. "
+                        f"Subtracting {removed} from {start} leaves {remain} pencils. "
+                        f"Therefore the box contains {remain} pencils after the removal."
+        })
     data_file = work / "train_data" / common.train_data_file(sample_cfg, dataset)
     data_file.parent.mkdir(parents=True, exist_ok=True)
-    data_file.write_text(json.dumps(sample) + "\n", encoding="utf-8")
+    data_file.write_text("".join(json.dumps(sample) + "\n" for sample in samples),
+                         encoding="utf-8")
     train_adapters.train_one(family, model_id, dataset, work, sample_cfg)
     adapter = work / "adapters" / family / common.adapter_dir_name(cfg, dataset)
     assert train_adapters.adapter_weights_exist(adapter)
+    metrics_path = adapter / "adapter_metrics.json"
+    metrics = json.loads(metrics_path.read_text())
+    if not float(metrics["delta_fro_norm_strength1"]) > 0:
+        raise RuntimeError(f"LoRA adapter has zero learned delta after one epoch; "
+                           f"inspect training loss and norms in {metrics_path}")
 
     base, tok = common.load_fp16_base(model_id, token=common.get_hf_token(), training=False)
     tok.padding_side = "left"
     model = PeftModel.from_pretrained(base, adapter, is_trainable=False)
     model.eval()
-    sanity = generate_d1_d4.sanity_check_scaling(model, tok, row["__prompt_text"], model_id)
+    try:
+        sanity = generate_d1_d4.sanity_check_scaling(model, tok, samples[0]["prompt"], model_id)
+    except Exception as exc:
+        raise RuntimeError(f"{exc}; adapter metrics: {metrics_path}") from exc
     common.set_lora_strength(model, 1.0)
     output = generate_d1_d4.generate_batch_oom_safe(
         model, tok, model_id, [row["__prompt_text"]], cfg["generation"],
@@ -117,8 +137,9 @@ def lora_one_epoch_and_generation(run_dir, row):
     del model, base, tok
     gc.collect()
     torch.cuda.empty_cache()
-    return {"model": model_id, "epoch": 1, "train_examples": 1,
-            "adapter_dir": str(adapter), "response_file": str(path)}
+    return {"model": model_id, "epoch": 1, "train_examples": train_examples,
+            "adapter_dir": str(adapter), "adapter_metrics": str(metrics_path),
+            "response_file": str(path)}
 
 
 def teacher_student_one_generation(run_dir, row):
