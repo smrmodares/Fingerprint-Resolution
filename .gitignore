@@ -13,3 +13,4 @@ Code/attribution/experiment_01_v2/data/
 Code/attribution/experiment_01_v2/results/
 *.sqlite3
 *.tmp
+Code/smoke/runs/
