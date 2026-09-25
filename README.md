@@ -16,7 +16,7 @@ Code and experiment layout accompanying the ICLR submission. The classification 
 | `Code/teacher_student` | Local model generation |
 | `Results` | Existing Experiment 1 v2 aggregate results |
 
-The prompt and response datasets are held from this repository pending a privacy review of generated contact information and key-shaped text. The result files are the original aggregate measurements; classification cannot be reproduced from this checkout until the matching datasets and raw embeddings have been released. No dataset has been silently changed. This status should be resolved before treating the repository as a complete public replication package.
+The four prompt lists, 216 generated-output CSVs, and canonical raw embedding files are copied byte-for-byte from the source project. Their Git blob hashes were checked after transfer. Model-generated text may itself contain contact details or key-shaped strings; those strings are part of the unmodified outputs.
 
 ## Protocol
 
@@ -30,4 +30,4 @@ python Code/attribution/make_tables.py
 
 ## Provenance and limitations
 
-The source project contains additional experiments not part of this package. The results here were computed by the v2 code in that project. Moving the historical paraphrase/embedding transport to OpenRouter preserves the transformation, feature and classifier procedures, but any newly requested paid responses can differ from the historical provider's cached responses. The original five-fold aggregate tables are preserved in `Results/`.
+The source project contains additional experiments not part of this package. The results here were computed by the v2 code in that project. Moving the historical paraphrase/embedding transport to OpenRouter preserves the transformation, feature and classifier procedures, but any newly requested paid responses can differ from the historical provider's cached responses. The original five-fold aggregate tables are preserved in `Results/`; the historical transformed-text and paraphrase cache is not part of this package.

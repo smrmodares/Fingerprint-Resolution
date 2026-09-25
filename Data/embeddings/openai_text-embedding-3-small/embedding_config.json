@@ -1,0 +1,5 @@
+{
+  "embedding_model": "openai/text-embedding-3-small",
+  "embed_max_tokens": 8000,
+  "created_at_utc": "2026-09-06T06:53:39.515811+00:00"
+}

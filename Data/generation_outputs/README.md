@@ -1,1 +1,1 @@
-Data for this directory are awaiting privacy review before publication. See the repository README for the protocol and expected layout.
+The canonical 16-model OpenRouter generation outputs are organized as one CSV per model under D1–D4. Each file is an unmodified source-project copy. Historical filename aliases are excluded; `Code/api_generation/config.json` and the v2 attribution config list the canonical tags and paths.

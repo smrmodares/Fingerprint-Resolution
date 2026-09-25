@@ -1,1 +1,1 @@
-Data for this directory are awaiting privacy review before publication. See the repository README for the protocol and expected layout.
+Llama and Qwen outputs for GSM8K and MATH adaptation, at all eight configured LoRA strengths, organized by D1–D4. All 128 CSVs are unmodified source-project copies. See `Code/lora/config/experiment.json` for the exact model IDs and settings.

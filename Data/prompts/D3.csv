@@ -1,0 +1,601 @@
+__prompt_id,__prompt_text,dataset,task_category,source_index,selection_rank
+EXP_001,"Explain why metal feels colder than wood at the same room temperature, focusing on heat transfer and human perception.",D3,explanation,,1
+EXP_002,"Explain how confirmation bias can influence everyday decision-making, and give two realistic examples that do not involve politics.",D3,explanation,,2
+EXP_003,Explain the difference between correlation and causation to an intelligent reader with no formal statistics background.,D3,explanation,,3
+EXP_004,Explain why coastal regions often have milder temperature swings than inland regions at similar latitudes.,D3,explanation,,4
+EXP_005,"Explain how a hash table works, including collisions, lookup time, and why resizing is sometimes necessary.",D3,explanation,,5
+EXP_006,Explain the basic idea of natural selection without using the phrase 'survival of the fittest'.,D3,explanation,,6
+EXP_007,"Explain why sleep can improve memory consolidation, distinguishing what is well established from what remains uncertain.",D3,explanation,,7
+EXP_008,Explain how inflation can reduce purchasing power even when a person's nominal salary increases.,D3,explanation,,8
+EXP_009,Explain why the sky appears blue during the day and often red or orange near sunset.,D3,explanation,,9
+EXP_010,"Explain the difference between symmetric and asymmetric encryption, including one practical use for each.",D3,explanation,,10
+EXP_011,Explain how vaccination can create population-level protection without implying that vaccines are perfectly effective.,D3,explanation,,11
+EXP_012,"Explain why a larger sample usually gives a more precise estimate of a population mean, using an intuitive example.",D3,explanation,,12
+EXP_013,Explain what a feedback loop is and contrast one stabilizing feedback loop with one amplifying feedback loop.,D3,explanation,,13
+EXP_014,Explain how recommendation systems can create filter bubbles even when they are optimized only for engagement.,D3,explanation,,14
+EXP_015,"Explain why compounding can have a large effect over long time periods, using a non-financial example as well as a financial one.",D3,explanation,,15
+EXP_016,Explain how a compiler differs from an interpreter and why many modern language runtimes blur that distinction.,D3,explanation,,16
+EXP_017,"Explain why eyewitness memory can change after an event, even when the witness is sincere and confident.",D3,explanation,,17
+EXP_018,Explain the difference between weather and climate and why a single unusually cold day does not disprove long-term warming.,D3,explanation,,18
+EXP_019,"Explain how antibiotic resistance develops and why stopping unnecessary antibiotic use can slow, but not instantly reverse, the problem.",D3,explanation,,19
+EXP_020,"Explain why multitasking often reduces performance on cognitively demanding tasks, even when a person feels productive.",D3,explanation,,20
+EXP_021,Explain the intuition behind gradient descent without relying on calculus notation.,D3,explanation,,21
+EXP_022,Explain why bridges and tall buildings are designed to move slightly rather than remain perfectly rigid.,D3,explanation,,22
+EXP_023,"Explain how opportunity cost affects choices when time, not money, is the main scarce resource.",D3,explanation,,23
+EXP_024,Explain why randomization is useful in controlled experiments and what problem it is meant to reduce.,D3,explanation,,24
+EXP_025,Explain the difference between a probability and an odds ratio using a simple everyday scenario.,D3,explanation,,25
+EXP_026,Explain how caching can make software faster and why stale cached data can also cause problems.,D3,explanation,,26
+EXP_027,Explain why languages borrow words from one another and how borrowed words can change pronunciation or meaning over time.,D3,explanation,,27
+EXP_028,"Explain how a central bank's interest-rate changes can influence borrowing, spending, and investment without assuming the effects are immediate.",D3,explanation,,28
+EXP_029,Explain why some materials are good electrical conductors while others are insulators at an intuitive atomic level.,D3,explanation,,29
+EXP_030,"Explain how peer review is intended to improve scientific work, while also describing two limitations of the process.",D3,explanation,,30
+EXP_031,"Explain why a model can perform well on training data yet fail on new data, using an intuitive analogy for overfitting.",D3,explanation,,31
+EXP_032,"Explain how urban trees can affect local temperatures, storm-water runoff, and air quality.",D3,explanation,,32
+EXP_033,"Explain why two clocks can disagree about elapsed time in special relativity, without using equations.",D3,explanation,,33
+EXP_034,"Explain the difference between a database transaction and an ordinary sequence of writes, including why atomicity matters.",D3,explanation,,34
+EXP_035,Explain how herd behavior can emerge in markets or crowds even when individuals are making locally reasonable decisions.,D3,explanation,,35
+EXP_036,Explain why biodiversity can make an ecosystem more resilient without claiming that more species always guarantees stability.,D3,explanation,,36
+EXP_037,Explain how a placebo effect differs from natural recovery and from measurement error in a medical study.,D3,explanation,,37
+EXP_038,Explain why passwords should be salted before hashing and what security problem salting addresses.,D3,explanation,,38
+EXP_039,Explain how a language model can generate fluent text without literally storing a database of complete sentences.,D3,explanation,,39
+EXP_040,Explain why measuring average performance alone can hide important differences between subgroups or individual cases.,D3,explanation,,40
+ARG_001,A graduate student is deciding whether to spend three months improving one strong paper or split the time across three early-stage projects. Give balanced advice and a decision framework.,D3,argument_advice,,41
+ARG_002,A small company is considering a four-day workweek but worries about customer coverage. Argue for a cautious pilot design rather than simply taking one side.,D3,argument_advice,,42
+ARG_003,A city library has a limited budget and must choose between extending weekend hours and buying more digital resources. Analyze the trade-offs and recommend a decision process.,D3,argument_advice,,43
+ARG_004,A researcher can either release code immediately with rough documentation or delay release for six weeks to make it easier to reproduce. Advise them while considering scientific openness and maintenance burden.,D3,argument_advice,,44
+ARG_005,A university course is debating whether attendance should count toward the final grade. Present the strongest arguments on both sides and propose a defensible policy.,D3,argument_advice,,45
+ARG_006,"A team keeps adding meetings because communication feels poor, but productivity is falling. Diagnose the likely problem and suggest a practical intervention.",D3,argument_advice,,46
+ARG_007,A friend wants to quit a stable job to start a business but has only four months of savings. Give structured advice without assuming either choice is obviously correct.,D3,argument_advice,,47
+ARG_008,"A school wants to ban smartphones during class time. Evaluate benefits, costs, enforcement issues, and possible middle-ground policies.",D3,argument_advice,,48
+ARG_009,A software team must choose between rewriting an old system from scratch and gradually replacing components. Compare the risks and recommend criteria for choosing.,D3,argument_advice,,49
+ARG_010,"A journal is considering requiring authors to share all analysis code at submission. Discuss fairness, reproducibility, and exceptions that may be necessary.",D3,argument_advice,,50
+ARG_011,A manager wants to rank employees using a single productivity metric because it is easy to measure. Explain why this may backfire and propose a better evaluation approach.,D3,argument_advice,,51
+ARG_012,A family is deciding whether to move closer to work at higher rent or keep a cheaper home with a long commute. Build a decision framework that includes non-monetary costs.,D3,argument_advice,,52
+ARG_013,A research group has promising results from a small pilot and is tempted to write the paper before running a larger validation. Advise them on when that is reasonable and when it is risky.,D3,argument_advice,,53
+ARG_014,A university wants to use AI tools to provide first-pass feedback on student writing. Evaluate how to deploy this responsibly without replacing instructor judgment.,D3,argument_advice,,54
+ARG_015,A startup wants every engineer to be on call because shared responsibility seems fair. Analyze whether equal rotation is actually fair and propose alternatives.,D3,argument_advice,,55
+ARG_016,A city is considering making public transit free rather than increasing service frequency. Compare the likely effects and recommend what evidence should guide the choice.,D3,argument_advice,,56
+ARG_017,A student learns faster from videos than textbooks but remembers less after a month. Advise how to redesign the study routine rather than choosing only one medium.,D3,argument_advice,,57
+ARG_018,"A hospital department is considering publishing surgeon-level outcome statistics. Discuss transparency benefits, statistical pitfalls, and unintended incentives.",D3,argument_advice,,58
+ARG_019,"A remote team is deciding whether to require cameras on during all meetings. Argue for a policy that balances communication quality, privacy, and fatigue.",D3,argument_advice,,59
+ARG_020,A nonprofit can fund either a highly measurable short-term program or a harder-to-measure program with potentially larger long-term benefits. Explain how to reason about the choice.,D3,argument_advice,,60
+ARG_021,"A professor is deciding whether to allow students to revise assignments after feedback. Discuss learning benefits, grading workload, and equity concerns.",D3,argument_advice,,61
+ARG_022,A company wants to eliminate junior roles because AI tools can perform many entry-level tasks. Analyze the long-term organizational risks of that strategy.,D3,argument_advice,,62
+ARG_023,A city wants to reduce traffic by raising downtown parking prices. Present a careful argument that considers behavioral responses and distributional effects.,D3,argument_advice,,63
+ARG_024,A research team is choosing between a very large benchmark with noisy labels and a smaller benchmark with carefully verified labels. Recommend how to choose based on the research question.,D3,argument_advice,,64
+ARG_025,A person wants to track every minute of the day to improve productivity. Explain when detailed tracking helps and when it can become counterproductive.,D3,argument_advice,,65
+ARG_026,A news organization is considering removing public comment sections because moderation is expensive. Evaluate the democratic and practical trade-offs.,D3,argument_advice,,66
+ARG_027,A company has a technically excellent employee who repeatedly disrupts collaboration. Advise a manager on how to respond without ignoring either performance or team health.,D3,argument_advice,,67
+ARG_028,A university is considering replacing some closed-book exams with open-resource assessments. Analyze how this changes what is measured and how cheating concerns should be handled.,D3,argument_advice,,68
+ARG_029,A research lab can afford either one expensive high-end GPU server or several cheaper machines. Give a decision framework based on workload rather than a universal recommendation.,D3,argument_advice,,69
+ARG_030,"A town wants to replace a central park lawn with drought-tolerant landscaping. Discuss environmental, recreational, accessibility, and community concerns.",D3,argument_advice,,70
+ARG_031,A student is choosing between taking a difficult course that is highly relevant to their goals and an easier course likely to improve their GPA. Give balanced advice.,D3,argument_advice,,71
+ARG_032,"A company wants to make all internal salary bands public. Analyze likely benefits, risks, and implementation choices that would determine whether transparency helps.",D3,argument_advice,,72
+ARG_033,A team has a deadline in two weeks and discovers a design flaw that could cause future maintenance problems but not immediate failure. Advise how to decide whether to fix it now.,D3,argument_advice,,73
+ARG_034,"A parent is deciding whether to give a child an allowance tied strictly to chores. Discuss what different arrangements may teach about responsibility, money, and family contribution.",D3,argument_advice,,74
+ARG_035,A conference is considering limiting each researcher to a fixed number of submissions per year. Analyze whether this would improve review quality or create new problems.,D3,argument_advice,,75
+ARG_036,A local government wants to use predictive models to prioritize building inspections. Explain what safeguards should be in place before deployment.,D3,argument_advice,,76
+ARG_037,A company wants to reward teams based only on whether quarterly targets are met. Explain how target-based incentives can distort behavior and suggest a more robust system.,D3,argument_advice,,77
+ARG_038,"A student is deciding whether to use spaced repetition for every subject. Explain where it is powerful, where it is insufficient, and how to combine it with deeper practice.",D3,argument_advice,,78
+ARG_039,"A research team finds a statistically significant effect that is much smaller than expected. Advise how they should interpret, report, and follow up on the result.",D3,argument_advice,,79
+ARG_040,"A public agency is deciding whether to publish preliminary data quickly during a crisis or wait for more validation. Give a framework for balancing speed, uncertainty, and public trust.",D3,argument_advice,,80
+CRE_001,"Write a short story about a lighthouse keeper who begins receiving weather reports from exactly one day in the future, but the reports become increasingly incomplete.",D3,creative,,81
+CRE_002,Write a scene in which two strangers realize they have both been pretending to know the same absent person for different reasons.,D3,creative,,82
+CRE_003,"Write a speculative story about a city where everyone is allowed to erase one memory each year, and a clerk discovers a pattern in what people choose to forget.",D3,creative,,83
+CRE_004,Write a quiet literary scene centered on a baker opening the shop before dawn on the final day before retirement.,D3,creative,,84
+CRE_005,Write a story told by a museum security camera that can remember visitors but cannot understand why one painting makes people cry.,D3,creative,,85
+CRE_006,Write a tense scene in which an astronaut receives a message from Earth that is clearly intended for someone else.,D3,creative,,86
+CRE_007,"Write a magical-realist story about a neighborhood where lost objects return on rainy evenings, but never to their original owners.",D3,creative,,87
+CRE_008,Write a scene between an elderly chess player and a child who does not know the rules but keeps noticing patterns the adult misses.,D3,creative,,88
+CRE_009,Write a short story about a translator who discovers that one sentence in an ancient manuscript changes meaning each time it is read aloud.,D3,creative,,89
+CRE_010,"Write a story in which a commuter train stops at a station that does not appear on any map, and only one passenger seems surprised.",D3,creative,,90
+CRE_011,"Write a scene where a musician performs a piece they have forgotten how to play, yet their hands remember it differently from the recording.",D3,creative,,91
+CRE_012,Write a short story about a botanist who finds that one greenhouse plant grows toward voices rather than light.,D3,creative,,92
+CRE_013,"Write a scene in a nearly empty hotel during a citywide blackout, focusing on the uneasy cooperation between the night manager and a guest.",D3,creative,,93
+CRE_014,Write a story about a clock repairer who is offered a watch that runs backward only when its owner lies.,D3,creative,,94
+CRE_015,Write a literary scene in which siblings sort through their childhood home and disagree about the history of an ordinary kitchen table.,D3,creative,,95
+CRE_016,Write a speculative story about a school where students receive one anonymous prediction about their adult life at graduation.,D3,creative,,96
+CRE_017,"Write a scene from the perspective of a dog waiting outside a hospital, using sensory detail without making the dog speak like a human.",D3,creative,,97
+CRE_018,Write a short story about an archivist who finds a box of letters addressed to people who have not been born yet.,D3,creative,,98
+CRE_019,Write a scene in which a chef loses the sense of taste on the morning of an important dinner and must rely on memory and other people.,D3,creative,,99
+CRE_020,"Write a story about a village where shadows disappear for one hour every noon, and one person's shadow returns late.",D3,creative,,100
+CRE_021,Write a quiet science-fiction scene about the last technician maintaining an obsolete communications satellite.,D3,creative,,101
+CRE_022,Write a story in which a photographer notices that one person appears in the background of pictures taken decades apart.,D3,creative,,102
+CRE_023,Write a scene between two former friends who meet unexpectedly while sheltering from a storm in a closed train station.,D3,creative,,103
+CRE_024,Write a short story about a child who can hear the faint sound made by promises when they are broken.,D3,creative,,104
+CRE_025,Write a scene in which a courtroom interpreter realizes that a witness is using a dialect with a meaning the official translation misses.,D3,creative,,105
+CRE_026,Write a story about an apartment building whose elevator occasionally opens onto a floor that should not exist.,D3,creative,,106
+CRE_027,Write a literary scene about a teacher reading a former student's novel and recognizing an event the teacher had misunderstood years earlier.,D3,creative,,107
+CRE_028,Write a story in which a small town's public clock begins losing exactly one minute every time someone leaves permanently.,D3,creative,,108
+CRE_029,Write a scene about a deep-sea researcher hearing a rhythmic sound that resembles machinery where no human equipment should be operating.,D3,creative,,109
+CRE_030,Write a short story about a postal worker who receives one undeliverable letter every year in the same handwriting but with a different return address.,D3,creative,,110
+CRE_031,Write a scene in which a family gathers for dinner while each person is privately waiting for the same phone call for a different reason.,D3,creative,,111
+CRE_032,Write a story about a repair shop that can fix any broken object except the one item each customer cares about most.,D3,creative,,112
+CRE_033,"Write a speculative scene in which people can temporarily lend each other skills, and a surgeon borrows the wrong person's memory before an emergency.",D3,creative,,113
+CRE_034,Write a short story about a cartographer mapping a desert where the roads move slightly every night.,D3,creative,,114
+CRE_035,Write a scene in an old cinema where the projectionist notices a new character appearing in a film they have screened hundreds of times.,D3,creative,,115
+CRE_036,Write a story about a scientist who receives experimental results signed with their own name from a date five years in the future.,D3,creative,,116
+CRE_037,"Write a literary scene about a woman returning a borrowed book after thirty years, with an unread note still inside it.",D3,creative,,117
+CRE_038,Write a story in which every mirror in a house reflects the room a few seconds late except one.,D3,creative,,118
+CRE_039,Write a scene about two rescue workers trapped in a stalled cable car while trying to decide whether the emergency radio can be trusted.,D3,creative,,119
+CRE_040,"Write a short story about a town that holds an annual festival for an event nobody can remember, until an outsider asks what it commemorates.",D3,creative,,120
+REW_001,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A project update written in a blunt tone):
+We finished the first prototype. It works on the main cases, but several edge cases still fail. The logging is messy and the setup instructions are incomplete. We can demo it, but it should not be treated as production-ready. The next step is to fix the failure cases and make installation reproducible.",D3,rewrite,,121
+REW_002,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A dense research-method paragraph):
+We evaluated the classifier using repeated random splits. Responses to the same prompt were kept together. Hyperparameters were selected on the training portion. We report macro-F1 because the classes are equally important, and we also inspect confusion matrices to identify model pairs that remain difficult to distinguish.",D3,rewrite,,122
+REW_003,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (An informal complaint to a service provider):
+The internet has dropped four times this week and every time I restart the router it comes back for a while. Support told me the line looks fine, but nothing has actually changed. I work from home and these interruptions are making meetings difficult.",D3,rewrite,,123
+REW_004,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A terse meeting note):
+Launch moved to Friday. Security review is still open. Design signed off. Two bugs remain: export sometimes duplicates rows and mobile login fails after password reset. Sam owns export. Priya owns login. Decision on launch by Thursday noon.",D3,rewrite,,124
+REW_005,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A technical explanation for non-specialists):
+The cache stores copies of recently requested data so the program does not need to recompute or fetch the same information repeatedly. This makes many operations faster, but cached values can become outdated if the underlying data changes before the cache is refreshed.",D3,rewrite,,125
+REW_006,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A defensive email draft):
+I don't think the delay is really on our side. We sent the files last Tuesday and didn't hear anything until Friday, when we were asked for a different format. We converted them that afternoon. If the deadline is now at risk, the timeline should reflect all of those steps.",D3,rewrite,,126
+REW_007,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A repetitive product description):
+This backpack is designed for everyday use. It has a laptop compartment for laptops, several pockets for organizing items, and padded straps for comfort. The material is water resistant, making the backpack useful when the weather is wet. It is suitable for work, school, and travel.",D3,rewrite,,127
+REW_008,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A vague research abstract):
+We study differences in language generated by several large language models. We train classifiers on generated text and find that models can often be identified. We also remove some obvious cues and observe that performance remains above chance. These findings may be useful for model attribution.",D3,rewrite,,128
+REW_009,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A long-winded policy statement):
+Because employees have different working patterns and because not all roles require the same degree of physical presence, the organization intends to provide managers with flexibility when determining remote-work arrangements, while also recognizing the importance of collaboration, team cohesion, and service availability.",D3,rewrite,,129
+REW_010,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A fragmented incident report):
+Server restarted 02:14. Alerts started 01:58. CPU normal. Disk queue high. Database connection pool saturated. Traffic was normal. Restart reduced errors. Same symptom returned 03:07. We disabled one background job and error rate dropped.",D3,rewrite,,130
+REW_011,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A casual explanation for a formal report):
+We tried the new onboarding flow with twelve people. Most got through it okay, but three got stuck on the permissions screen and two thought the final confirmation button meant they would be charged immediately. Nobody had trouble creating an account.",D3,rewrite,,131
+REW_012,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A promotional paragraph that overclaims):
+Our revolutionary scheduling platform completely eliminates wasted time and guarantees that every team will become more productive from the first day. Its intelligent automation solves calendar conflicts instantly and makes traditional scheduling tools obsolete.",D3,rewrite,,132
+REW_013,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A technical note with too much jargon):
+The service implements an idempotent retryable ingestion path backed by append-only event persistence, with downstream consumers materializing denormalized views and using watermark-based reconciliation to mitigate out-of-order delivery.",D3,rewrite,,133
+REW_014,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (An awkward recommendation letter excerpt):
+Mina was in my class and got a very high grade. She asked many questions and was interested in the course. She also did a project that was difficult and she completed it well. I think she can do graduate work because she works hard and learns quickly.",D3,rewrite,,134
+REW_015,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A confusing travel advisory):
+The trail is open, except the northern section is closed after marker 18, although hikers can still reach the lake if they use the eastern connector. The connector is longer and has no water source. People starting after 2 p.m. are advised not to attempt the full loop.",D3,rewrite,,135
+REW_016,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A repetitive explanation of a statistical result):
+The difference was statistically significant, which means the observed difference was unlikely under the null model. Statistical significance does not mean the difference was large. The effect was actually small, so the significant result should not be interpreted as showing a large practical effect.",D3,rewrite,,136
+REW_017,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A rough cover-letter paragraph):
+I am applying because this position matches the kind of machine learning work I have been doing. I have experience with Python, model evaluation, and NLP research. I also like work that connects experiments with real products, which seems to be part of this role.",D3,rewrite,,137
+REW_018,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A terse safety instruction):
+If the battery is swollen, stop using the device. Do not charge it. Keep it away from heat and anything flammable. Do not puncture it. Contact an appropriate repair or recycling service for safe handling.",D3,rewrite,,138
+REW_019,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A cluttered project proposal opening):
+The goal of this project is to build a dashboard for tracking experiments, because currently experiment information is stored in notebooks, chat messages, and spreadsheets, which makes it hard to know what is running, what failed, what data version was used, and which result belongs to which code version.",D3,rewrite,,139
+REW_020,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A choppy biography paragraph):
+Leila studied architecture. She later moved into interaction design. She worked at two small studios. She became interested in public spaces and accessibility. Her recent work combines digital interfaces with physical wayfinding systems.",D3,rewrite,,140
+REW_021,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A rambling explanation to a student):
+You can think of overfitting as when the model kind of learns the exact examples too much, so it looks really good on what it already saw, but then when you show it something new it doesn't do as well because it didn't really learn the broader pattern in the way you wanted.",D3,rewrite,,141
+REW_022,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A dry museum label):
+This ceramic vessel was produced in the late nineteenth century. The maker is unknown. Its painted surface combines floral motifs with geometric borders. Wear around the rim suggests repeated household use before the object entered a private collection.",D3,rewrite,,142
+REW_023,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (An unclear bug report):
+Sometimes saving doesn't work. It mostly happens after editing a record and then moving to another tab. The spinner appears and goes away, but when you refresh the old value is back. I saw it in Chrome twice and another person saw it in Firefox.",D3,rewrite,,143
+REW_024,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A stiff thank-you message):
+I wish to express my appreciation for the time you allocated to discussing the project with me. The suggestions you provided regarding the evaluation design and presentation of limitations were useful and will be considered as I revise the work.",D3,rewrite,,144
+REW_025,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A repetitive sustainability statement):
+We are committed to reducing waste. Reducing waste is important to our environmental goals. We plan to reduce packaging waste, office waste, and waste from returned products. We will measure waste so that we can see whether our waste-reduction efforts are working.",D3,rewrite,,145
+REW_026,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A rough news-style summary):
+The council approved the new zoning plan by a narrow vote Tuesday night. Supporters said it could allow more housing near transit. Opponents worried about parking and neighborhood character. Several amendments were added, including a review after two years.",D3,rewrite,,146
+REW_027,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A confusing instructions paragraph):
+To reset the device, first make sure it is turned on, then hold the side button, but if the status light is red you should connect the charger first. Keep holding until the light flashes twice. Do not release after the first flash because that only restarts the network module.",D3,rewrite,,147
+REW_028,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (An overly emotional customer response):
+We are extremely sorry that this terrible and unacceptable situation happened to you. We understand how unbelievably frustrating it must have been and we deeply regret every inconvenience. We will absolutely do everything possible to make this right as quickly as humanly possible.",D3,rewrite,,148
+REW_029,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A compact experimental result note):
+Across five seeds, accuracy ranged from 61.2% to 65.0%. The mean was 63.4%. Removing punctuation reduced the mean to 58.1%. A length-only baseline reached 31.7%, indicating that length explains some but not most of the attribution signal.",D3,rewrite,,149
+REW_030,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A vague executive update):
+The migration is progressing, but there are still dependencies that could affect the timeline. Most core services have moved. A few teams need additional support, and we are monitoring performance closely. We expect to have a clearer view of the remaining risk soon.",D3,rewrite,,150
+REW_031,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A bureaucratic public notice):
+Residents are hereby advised that temporary modifications to normal traffic circulation will be implemented in connection with scheduled maintenance activities. Motorists should anticipate intermittent lane restrictions and are encouraged to utilize alternative routes where feasible.",D3,rewrite,,151
+REW_032,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A rough methods instruction):
+Take the dataset and split by prompt, not by response. Fit the vectorizer only on training text. Tune the classifier using only training folds. Then test on prompts that were never used during fitting or tuning. Repeat with several seeds and report uncertainty.",D3,rewrite,,152
+REW_033,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A clumsy event invitation):
+We are having a small research meetup next Thursday and would like you to come if you are free. There will be short talks, then some time for people to discuss projects and meet each other. Food will be available. Please let us know if you can attend.",D3,rewrite,,153
+REW_034,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (An overpacked app description):
+The app lets users capture quick notes, tag them, link related notes, add reminders, attach files, search across everything, share selected notes with collaborators, and view a timeline of recent activity, all from a single workspace intended to reduce context switching.",D3,rewrite,,154
+REW_035,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A hesitant recommendation):
+The results seem promising and I think we probably should continue, although there are still some issues. The sample is not very large, and one model is easier to classify than the others, but the performance stays above chance after several controls.",D3,rewrite,,155
+REW_036,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A plain-language health explanation):
+Muscles can feel sore a day after unfamiliar exercise because the activity creates small amounts of tissue stress and triggers an inflammatory repair response. The soreness does not mean lactic acid is still trapped in the muscle, and more soreness does not necessarily mean a better workout.",D3,rewrite,,156
+REW_037,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A terse handoff note):
+Client approved the concept. Need final copy by Monday. Legal has one unresolved claim in section three. Images are licensed. Mobile layout still needs QA. If legal does not respond by Friday, remove the disputed sentence and ship without it.",D3,rewrite,,157
+REW_038,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A repetitive educational paragraph):
+Practice is important for learning because practice helps strengthen skills. But not all practice is equally useful. Practice that includes feedback and requires retrieval is often more effective than simply repeating the same material in the same way.",D3,rewrite,,158
+REW_039,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (A poorly organized research limitation):
+There are several limitations. We used only English prompts. The models were all instruction-tuned. Some outputs were truncated. Also, our classifier may use style differences that are caused by prompting rather than the underlying model, and we did not test local deployments.",D3,rewrite,,159
+REW_040,"Rewrite the following material into a polished, coherent version suitable for an educated general audience. Preserve the factual meaning, improve organization and tone, and do not refer to the rewriting process.
+
+Material (An abrupt professional bio):
+Arman is a doctoral researcher working on natural language processing and large language models. His work focuses on evaluation, model behavior, and reliable experimental design. He has reviewed for major NLP venues and has experience building reproducible machine-learning pipelines.",D3,rewrite,,160
+SOU_001,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Urban heat
+Source notes:
+- Dark roofs and pavement absorb solar energy and release heat slowly after sunset.
+- Trees cool nearby air through shade and evapotranspiration.
+- Dense neighborhoods can trap heat when airflow is limited.
+- Heat exposure is often uneven because tree cover and building quality vary across neighborhoods.",D3,source_synthesis,,161
+SOU_002,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Coral bleaching
+Source notes:
+- Corals live in partnership with microscopic algae that provide much of their energy.
+- Prolonged heat stress can cause corals to expel these algae, producing a pale or white appearance.
+- Bleached corals are not necessarily dead, but prolonged stress increases mortality risk.
+- Local pollution and overfishing can reduce a reef's ability to recover from thermal stress.",D3,source_synthesis,,162
+SOU_003,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Battery recycling
+Source notes:
+- Lithium-ion batteries contain valuable metals that can be recovered.
+- Damaged batteries can ignite if crushed or handled improperly.
+- Recycling processes vary in how much material they recover and how much energy they consume.
+- Collection systems are a major practical bottleneck because batteries are dispersed across many products and households.",D3,source_synthesis,,163
+SOU_004,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Open-source maintenance
+Source notes:
+- Popular open-source projects may be maintained by a small number of unpaid or lightly funded contributors.
+- Organizations can depend heavily on these projects without contributing engineering time or money.
+- Security fixes may require rapid coordination across maintainers, vendors, and downstream users.
+- Funding improves capacity but does not automatically solve governance or burnout problems.",D3,source_synthesis,,164
+SOU_005,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Wetland restoration
+Source notes:
+- Wetlands can store floodwater and slow peak runoff.
+- They provide habitat for many species and can trap sediment and nutrients.
+- Restored wetlands do not always reproduce the ecological functions of undisturbed wetlands immediately.
+- Land availability and upstream water management strongly affect restoration outcomes.",D3,source_synthesis,,165
+SOU_006,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Food waste
+Source notes:
+- Households discard food for reasons including overbuying, confusion about date labels, and poor meal planning.
+- Retail standards can lead to rejection of edible produce for cosmetic reasons.
+- Preventing waste generally preserves more resources than composting food after it is discarded.
+- Some waste is unavoidable, so recovery and composting still have a role.",D3,source_synthesis,,166
+SOU_007,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Remote work
+Source notes:
+- Remote work can reduce commuting time and expand hiring geography.
+- Some employees report improved concentration at home, while others experience isolation or distraction.
+- Coordination costs can rise when communication becomes more asynchronous or documentation is weak.
+- Effects vary by job type, team norms, home environment, and management practices.",D3,source_synthesis,,167
+SOU_008,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Wildfire management
+Source notes:
+- Decades of fire suppression can allow combustible vegetation to accumulate in some ecosystems.
+- Prescribed burns can reduce fuel under carefully controlled conditions.
+- Smoke from prescribed fire has health costs, but uncontrolled wildfires can produce much larger smoke events.
+- Climate, land use, ignition patterns, and vegetation management all influence wildfire risk.",D3,source_synthesis,,168
+SOU_009,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Microplastics
+Source notes:
+- Microplastics originate from fragmentation of larger plastics as well as direct sources such as fibers and tire wear.
+- They have been detected in oceans, soils, air, and biological samples.
+- Detection does not by itself establish the size of a health effect.
+- Research is complicated by varied particle sizes, chemical compositions, and measurement methods.",D3,source_synthesis,,169
+SOU_010,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Public transit frequency
+Source notes:
+- Shorter wait times can make transit more attractive even without changing fares.
+- Higher service frequency can require more vehicles, operators, and operating funds.
+- Ridership gains may be largest on routes where existing waits are long or connections are unreliable.
+- Frequency improvements can also reduce the penalty of missed transfers.",D3,source_synthesis,,170
+SOU_011,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Language revitalization
+Source notes:
+- A language can decline when younger generations stop using it in daily life.
+- School instruction can help but may be insufficient if the language has little presence at home or in public life.
+- Media, community events, and digital tools can increase opportunities for use.
+- Revitalization goals differ: some communities prioritize fluent speakers, others broader cultural knowledge or symbolic use.",D3,source_synthesis,,171
+SOU_012,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Reproducible science
+Source notes:
+- Sharing code can make analytical choices easier to inspect.
+- Reproducibility also depends on data access, software versions, random seeds, and computational environment.
+- A script that runs successfully does not prove that the scientific design is valid.
+- Documentation and provenance records reduce ambiguity about how results were produced.",D3,source_synthesis,,172
+SOU_013,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Urban cycling
+Source notes:
+- Protected bicycle lanes can reduce conflicts between cyclists and motor vehicles.
+- A connected network is generally more useful than isolated short segments.
+- Intersections often remain high-risk points even when mid-block protection is strong.
+- Perceived safety can influence whether less-confident riders choose to cycle.",D3,source_synthesis,,173
+SOU_014,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Groundwater
+Source notes:
+- Groundwater is replenished when water infiltrates soil and reaches an aquifer.
+- Pumping faster than long-term recharge can lower water tables.
+- Declining groundwater can increase pumping costs and reduce flows to connected rivers or wetlands.
+- Some aquifers recover slowly because recharge rates are low.",D3,source_synthesis,,174
+SOU_015,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Data centers
+Source notes:
+- Data centers consume electricity for computation and for cooling and power management.
+- Water use varies substantially by cooling technology, climate, and electricity generation source.
+- Efficiency improvements can reduce resource use per computation while total demand may still rise.
+- Location affects both grid emissions and local water constraints.",D3,source_synthesis,,175
+SOU_016,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Antibiotic stewardship
+Source notes:
+- Antibiotics treat bacterial infections but do not treat viral infections.
+- Exposure to antibiotics creates selection pressure favoring resistant bacteria.
+- Stewardship programs aim to use the right drug, dose, and duration when treatment is needed.
+- Underuse can also be harmful when a serious bacterial infection is left inadequately treated.",D3,source_synthesis,,176
+SOU_017,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Mangroves
+Source notes:
+- Mangrove roots can reduce wave energy and stabilize some shorelines.
+- Mangrove forests provide nursery habitat for fish and store carbon-rich sediments.
+- They can be damaged by coastal development, pollution, and altered freshwater flows.
+- Their protective effect depends on forest width, density, storm characteristics, and local geography.",D3,source_synthesis,,177
+SOU_018,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Heat pumps
+Source notes:
+- Heat pumps move heat rather than generating it directly from electrical resistance.
+- Their efficiency depends partly on the temperature difference between indoors and outdoors.
+- Modern cold-climate systems can operate at low outdoor temperatures, though performance can decline in extreme cold.
+- Building insulation and electricity prices strongly influence operating cost.",D3,source_synthesis,,178
+SOU_019,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: E-waste
+Source notes:
+- Electronic waste contains reusable components and valuable metals.
+- Informal recycling can expose workers to toxic substances when devices are burned or chemically processed without controls.
+- Longer product life and repairability can reduce the rate at which devices become waste.
+- Collection and traceability are important because discarded electronics often cross borders.",D3,source_synthesis,,179
+SOU_020,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Citizen science
+Source notes:
+- Volunteer observers can collect data across larger areas than a small research team could cover alone.
+- Participant skill and observation effort can vary.
+- Careful protocols, training, and statistical models can reduce some forms of measurement bias.
+- Citizen-science projects can also increase public engagement with research.",D3,source_synthesis,,180
+SOU_021,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Green roofs
+Source notes:
+- Vegetated roofs can retain some rainfall and delay runoff.
+- They can reduce roof-surface temperatures and provide limited habitat.
+- Performance depends on substrate depth, plant choice, climate, and maintenance.
+- Installation cost and structural load can limit use on existing buildings.",D3,source_synthesis,,181
+SOU_022,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Fisheries
+Source notes:
+- Catch limits are intended to keep harvest from exceeding a population's ability to replenish.
+- Fish populations fluctuate because of environmental conditions as well as fishing pressure.
+- Illegal or unreported catch makes stock assessment more uncertain.
+- Rules that ignore local livelihoods can face low compliance even when biologically justified.",D3,source_synthesis,,182
+SOU_023,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Indoor air
+Source notes:
+- Ventilation dilutes indoor pollutants by replacing indoor air with outdoor air.
+- Filtration can remove particles but does not remove every gaseous pollutant.
+- Outdoor air quality affects whether more ventilation is beneficial at a given time.
+- Occupancy, cooking, cleaning products, and building materials all influence indoor pollutant levels.",D3,source_synthesis,,183
+SOU_024,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Soil carbon
+Source notes:
+- Plants move carbon into soils through roots and decomposing organic matter.
+- Soil carbon can be lost when decomposition accelerates or soil is disturbed.
+- Practices such as cover cropping may increase soil carbon in some contexts.
+- The amount stored depends on climate, soil type, crop system, and the starting condition of the soil.",D3,source_synthesis,,184
+SOU_025,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Night lighting
+Source notes:
+- Artificial light at night can change animal behavior, including migration, feeding, and reproduction.
+- Blue-rich light strongly affects some biological systems.
+- Shielding fixtures and reducing unnecessary brightness can limit light spill.
+- Safety, visibility, energy use, and ecological effects must be considered together.",D3,source_synthesis,,185
+SOU_026,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Desalination
+Source notes:
+- Reverse-osmosis desalination removes salts by forcing water through membranes under pressure.
+- The process requires substantial energy compared with many conventional freshwater sources.
+- It produces concentrated brine that must be managed.
+- Desalination can provide a drought-resistant supply where coastal access and financing make it feasible.",D3,source_synthesis,,186
+SOU_027,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Building insulation
+Source notes:
+- Insulation slows heat transfer through walls, roofs, and floors.
+- Air leakage can undermine insulation performance by allowing uncontrolled exchange with outdoor air.
+- Benefits depend on climate, energy prices, building design, and existing insulation levels.
+- Poor moisture management can create condensation or mold problems in some assemblies.",D3,source_synthesis,,187
+SOU_028,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Pollinator habitat
+Source notes:
+- Many crops and wild plants depend partly on animal pollinators.
+- Flower-rich habitat can provide food across more of the growing season.
+- Pesticide exposure, pathogens, climate, and habitat fragmentation can all affect pollinator populations.
+- Different pollinator species have different nesting and feeding requirements.",D3,source_synthesis,,188
+SOU_029,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Road pricing
+Source notes:
+- Congestion charges make driving at busy times more expensive.
+- Drivers may respond by changing travel time, route, mode, or whether they make the trip.
+- Revenue can be returned to residents or invested in transportation alternatives.
+- Equity effects depend strongly on who pays, who benefits, and what alternatives are available.",D3,source_synthesis,,189
+SOU_030,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Academic replication
+Source notes:
+- A direct replication repeats a prior study as closely as practical.
+- A conceptual replication tests the underlying claim using different methods or settings.
+- Failure to reproduce a result can arise from sampling variation, hidden methodological differences, or a weak original effect.
+- Replication is most informative when procedures and analysis decisions are transparent.",D3,source_synthesis,,190
+SOU_031,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Agricultural irrigation
+Source notes:
+- Drip irrigation can deliver water near plant roots with lower evaporative loss than some surface methods.
+- Higher efficiency per unit of water does not always reduce total basin-wide water consumption if irrigated area expands.
+- Salinity can accumulate when insufficient water moves salts below the root zone.
+- Crop choice and water pricing influence how technology affects total demand.",D3,source_synthesis,,191
+SOU_032,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Public parks
+Source notes:
+- Accessible parks can support recreation, social interaction, and exposure to nature.
+- Benefits depend on safety, maintenance, amenities, and how easily residents can reach the space.
+- New parks can raise nearby property values, which may create displacement pressure.
+- Community participation can influence whether park design matches local needs.",D3,source_synthesis,,192
+SOU_033,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Ocean acidification
+Source notes:
+- The ocean absorbs a portion of atmospheric carbon dioxide.
+- Dissolved carbon dioxide changes seawater chemistry and reduces carbonate ion availability.
+- Some shell-building organisms can find it harder to form or maintain calcium-carbonate structures.
+- Responses differ among species and interact with temperature, nutrients, and other stressors.",D3,source_synthesis,,193
+SOU_034,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: AI energy use
+Source notes:
+- The energy used by an AI service depends on model size, hardware efficiency, workload, and data-center operation.
+- Training and inference have different usage patterns.
+- Per-query efficiency can improve while total electricity use rises if demand grows rapidly.
+- Comparisons are difficult when providers disclose different levels of operational detail.",D3,source_synthesis,,194
+SOU_035,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Composting
+Source notes:
+- Composting converts organic waste into a stabilized soil amendment through microbial decomposition.
+- Oxygen, moisture, temperature, and the balance of carbon-rich and nitrogen-rich materials affect the process.
+- Poorly managed piles can produce odors or methane.
+- Composting food scraps can divert waste from landfills but does not recover the resources used to produce uneaten food.",D3,source_synthesis,,195
+SOU_036,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Floodplains
+Source notes:
+- Floodplains provide space for rivers to spread during high flows.
+- Development on floodplains can increase exposure of people and property.
+- Levees can reduce frequent flooding locally but may shift risk or create severe consequences if they fail.
+- Restoring floodplain connectivity can provide habitat as well as flood-storage benefits.",D3,source_synthesis,,196
+SOU_037,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Small modular reactors
+Source notes:
+- Small modular reactors are designed around standardized reactor units smaller than traditional large nuclear plants.
+- Factory production could reduce some construction risks if enough units are manufactured.
+- Economies of scale may favor larger plants, while modularity may reduce financing and scheduling risk.
+- Waste management, regulation, safety, and cost remain central considerations.",D3,source_synthesis,,197
+SOU_038,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Forest corridors
+Source notes:
+- Habitat corridors can connect otherwise isolated patches of habitat.
+- Connectivity may help animals move, find mates, or shift range as climate changes.
+- Corridors can also facilitate movement of predators, disease, or invasive species in some cases.
+- Effectiveness depends on corridor width, habitat quality, target species, and surrounding land use.",D3,source_synthesis,,198
+SOU_039,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: School ventilation
+Source notes:
+- Respiratory aerosols can accumulate more easily in poorly ventilated indoor spaces.
+- Opening windows may improve ventilation but is affected by weather, noise, and outdoor pollution.
+- Mechanical ventilation can provide controlled air exchange when properly maintained.
+- Portable particle filters can supplement ventilation but do not replace fresh-air requirements in all situations.",D3,source_synthesis,,199
+SOU_040,"Using only the source notes below, write a coherent synthesis that explains the topic, connects the points, and makes the trade-offs or uncertainties clear. Do not add specific facts that are not supported by the notes.
+
+Topic: Repairability
+Source notes:
+- Products that use standard fasteners and replaceable components are often easier to repair.
+- Software locks and unavailable spare parts can limit repair even when physical disassembly is simple.
+- Repair can extend product life and reduce waste, but labor cost may exceed replacement cost for inexpensive goods.
+- Designing for repair can involve trade-offs with size, waterproofing, or manufacturing complexity.",D3,source_synthesis,,200
