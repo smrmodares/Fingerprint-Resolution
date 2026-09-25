@@ -1,0 +1,195 @@
+{
+  "seed": 20260905,
+  "datasets": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "all_models": [
+    "meta-llama/llama-3.1-8b-instruct",
+    "meta-llama/llama-3.1-70b-instruct",
+    "meta-llama/llama-3.3-70b-instruct",
+    "meta-llama/llama-4-maverick",
+    "qwen/qwen3-8b",
+    "qwen/qwen3-14b",
+    "qwen/qwen3-32b",
+    "mistralai/mistral-small-24b-instruct-2501",
+    "mistralai/mistral-small-3.2-24b-instruct",
+    "google/gemma-4-26b-a4b-it",
+    "google/gemma-4-31b-it",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-flash-0731",
+    "anthropic/claude-haiku-4.5",
+    "google/gemini-2.5-flash",
+    "openai/gpt-4.1"
+  ],
+  "families": {
+    "meta-llama/llama-3.1-8b-instruct": "Llama",
+    "meta-llama/llama-3.1-70b-instruct": "Llama",
+    "meta-llama/llama-3.3-70b-instruct": "Llama",
+    "meta-llama/llama-4-maverick": "Llama",
+    "qwen/qwen3-8b": "Qwen",
+    "qwen/qwen3-14b": "Qwen",
+    "qwen/qwen3-32b": "Qwen",
+    "mistralai/mistral-small-24b-instruct-2501": "Mistral",
+    "mistralai/mistral-small-3.2-24b-instruct": "Mistral",
+    "google/gemma-4-26b-a4b-it": "Gemma",
+    "google/gemma-4-31b-it": "Gemma",
+    "deepseek/deepseek-v4-flash": "DeepSeek",
+    "deepseek/deepseek-v4-flash-0731": "DeepSeek",
+    "anthropic/claude-haiku-4.5": "Anthropic",
+    "google/gemini-2.5-flash": "Gemini",
+    "openai/gpt-4.1": "OpenAI"
+  },
+  "representative_selection_rule": "Newest included release in each family; if the family members are the same release, use the largest general-purpose instruction model. Singleton families use their only model.",
+  "representatives": {
+    "Llama": "meta-llama/llama-4-maverick",
+    "Qwen": "qwen/qwen3-32b",
+    "Mistral": "mistralai/mistral-small-3.2-24b-instruct",
+    "Gemma": "google/gemma-4-31b-it",
+    "DeepSeek": "deepseek/deepseek-v4-flash-0731",
+    "Anthropic": "anthropic/claude-haiku-4.5",
+    "Gemini": "google/gemini-2.5-flash",
+    "OpenAI": "openai/gpt-4.1"
+  },
+  "legacy_aliases": {
+    "meta-llama/llama-4-maverick": "Llama-4",
+    "deepseek/deepseek-v4-flash": "DeepSeek-v4",
+    "anthropic/claude-haiku-4.5": "Claude-Haiku-4.5",
+    "google/gemini-2.5-flash": "Gemini-2.5-Flash",
+    "openai/gpt-4.1": "GPT-4.1"
+  },
+  "embedding_model": "openai/text-embedding-3-small",
+  "embedding_dim": 1536,
+  "paraphrase_model": "openai/gpt-4o-mini-2024-07-18",
+  "api_provider": "openrouter",
+  "paraphrase_scope": "headline_representatives",
+  "paraphrase_temperature": 0,
+  "paraphrase_top_p": 1,
+  "paraphrase_max_tokens": 2048,
+  "p1_fraction": 0.3333333333333333,
+  "p1_min_sentences_to_edit": 1,
+  "p1_protocol_version": "p1_multi_target_single_call_v1",
+  "p1_api_packaging": "one_request_per_response_with_all_selected_targets",
+  "paraphrase_generation_integrity_attempts": 6,
+  "paraphrase_quality_filter": "none",
+  "paraphrase_reasoning_enabled": false,
+  "paraphrase_prompt_version": "gpt4o-mini-v7-p1-multitarget-p2-v6-no-qc",
+  "views_main": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "P1",
+    "P2"
+  ],
+  "views_companion": [
+    "P1_star",
+    "P2_star"
+  ],
+  "feature_sets": [
+    "behavioral",
+    "stylometric",
+    "tfidf",
+    "embedding",
+    "centered_embedding",
+    "combined"
+  ],
+  "combined_feature_protocol": "balanced_family_blocks_l2_v2",
+  "combined_feature_blocks": [
+    "behavioral",
+    "stylometric",
+    "tfidf",
+    "embedding"
+  ],
+  "combined_block_normalization": "independent row-L2 normalization after train-fold-native preprocessing",
+  "combined_centered_embedding_excluded": true,
+  "archive_prior_unbalanced_combined": true,
+  "classifiers": [
+    "lr",
+    "mlp1"
+  ],
+  "outer_folds": 5,
+  "statistics_policy": "five_fold_point_estimates_only",
+  "compute_confidence_intervals": false,
+  "compute_randomization_tests": false,
+  "bootstrap_reps": 0,
+  "randomization_reps": 0,
+  "formal_statistics_optional_future": true,
+  "lr_C_grid": [
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "lr_gpu_features": [
+    "embedding",
+    "centered_embedding",
+    "combined"
+  ],
+  "lr_gpu_backend": "torch_cuda_lbfgs",
+  "lr_gpu_objective": "mean_multinomial_cross_entropy_plus_l2_over_2Cn",
+  "lr_gpu_max_iter": 160,
+  "lr_gpu_max_eval": 320,
+  "lr_gpu_tolerance_grad": 1e-06,
+  "lr_gpu_tolerance_change": 1e-09,
+  "lr_gpu_history_size": 20,
+  "lr_cpu_features": [
+    "behavioral",
+    "stylometric",
+    "tfidf"
+  ],
+  "archive_prior_cpu_embedding_lr": true,
+  "tfidf": {
+    "word_ngram_min": 1,
+    "word_ngram_max": 2,
+    "word_max_features": 5000,
+    "char_ngram_min": 3,
+    "char_ngram_max": 5,
+    "char_max_features": 5000,
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "mlp": {
+    "hidden1": [
+      256
+    ],
+    "hidden2": [
+      256,
+      128
+    ],
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "max_epochs": 80,
+    "patience": 8,
+    "activation": "relu"
+  },
+  "edge_crop_tiny_max_words": 10,
+  "edge_crop_tiny_words_each_side": 0,
+  "edge_crop_short_max_words": 20,
+  "edge_crop_short_words_each_side": 1,
+  "edge_crop_medium_max_words": 50,
+  "edge_crop_medium_words_each_side": 5,
+  "edge_crop_long_words_each_side": 15,
+  "edge_crop_words_each_side": 15,
+  "auto_repair_request_limit": 100,
+  "api": {
+    "paraphrase_concurrency": 32,
+    "embedding_concurrency": 8,
+    "embedding_batch_size": 64,
+    "max_retries": 5,
+    "timeout_seconds": 300,
+    "fallback_prompt_price_per_token": 1.5e-07,
+    "fallback_completion_price_per_token": 6e-07,
+    "fallback_embedding_price_per_token": 2e-08,
+    "rough_paraphrase_seconds_per_request": 3.5,
+    "rough_embedding_seconds_per_batch": 2
+  },
+  "embedding_max_tokens": 7800,
+  "openrouter_base_url": "https://openrouter.ai/api/v1",
+  "openrouter_paraphrase_model": "openai/gpt-4o-mini-2024-07-18",
+  "openrouter_embedding_model": "openai/text-embedding-3-small",
+  "input_root": "Data/generation_outputs"
+}

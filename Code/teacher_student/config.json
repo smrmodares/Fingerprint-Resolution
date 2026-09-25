@@ -1,0 +1,81 @@
+{
+  "temperature": 1.0,
+  "top_p": 0.9,
+  "max_new_tokens": 2048,
+  "base_seed": 20260910,
+  "save_every_batch": true,
+  "models": [
+    {
+      "id": "meta-llama/Llama-3.1-8B",
+      "family": "llama31_minitron",
+      "role": "teacher",
+      "relationship": "Llama-3.1 8B base teacher for NVIDIA Minitron compression",
+      "prompt_mode": "base_instruction_wrapper",
+      "quantization": "none",
+      "max_batch": 4
+    },
+    {
+      "id": "nvidia/Llama-3.1-Minitron-4B-Width-Base",
+      "family": "llama31_minitron",
+      "role": "student",
+      "relationship": "width-pruned + knowledge-distilled from Llama-3.1 8B",
+      "prompt_mode": "base_instruction_wrapper",
+      "quantization": "none",
+      "max_batch": 8
+    },
+    {
+      "id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "family": "mistral_nemo_minitron",
+      "role": "teacher",
+      "relationship": "Mistral-NeMo 12B instruct parent",
+      "prompt_mode": "chat_template",
+      "quantization": "none",
+      "max_batch": 2
+    },
+    {
+      "id": "nvidia/Mistral-NeMo-Minitron-8B-Instruct",
+      "family": "mistral_nemo_minitron",
+      "role": "student",
+      "relationship": "instruction-tuned descendant of 8B base pruned/distilled from Mistral-NeMo 12B",
+      "prompt_mode": "chat_template",
+      "quantization": "none",
+      "max_batch": 4
+    },
+    {
+      "id": "google/gemma-2-27b-it",
+      "family": "gemma2_distillation",
+      "role": "teacher",
+      "relationship": "Gemma 2 27B teacher",
+      "prompt_mode": "chat_template",
+      "quantization": "8bit",
+      "max_batch": 1
+    },
+    {
+      "id": "google/gemma-2-2b-it",
+      "family": "gemma2_distillation",
+      "role": "student",
+      "relationship": "Gemma 2 2B trained with knowledge distillation from 27B",
+      "prompt_mode": "chat_template",
+      "quantization": "8bit",
+      "max_batch": 16
+    }
+  ],
+  "datasets": {
+    "D1": {
+      "path": "Data/prompts/D1.csv",
+      "prompt_column": "__prompt_text"
+    },
+    "D2": {
+      "path": "Data/prompts/D2.csv",
+      "prompt_column": "__prompt_text"
+    },
+    "D3": {
+      "path": "Data/prompts/D3.csv",
+      "prompt_column": "__prompt_text"
+    },
+    "D4": {
+      "path": "Data/prompts/D4.csv",
+      "prompt_column": "__prompt_text"
+    }
+  }
+}

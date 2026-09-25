@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.fingerprint_venv/
+.fingerprint_cache/
+.exp1_cache/
+.exp1_v2_cache/
+Code/lora/runs/
+Code/lora/.hf_cache/
+Code/teacher_student/logs/
+Code/teacher_student/result_zips/
+Code/attribution/experiment_01_v2/data/
+Code/attribution/experiment_01_v2/results/
+*.sqlite3
+*.tmp

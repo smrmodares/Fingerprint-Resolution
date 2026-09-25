@@ -1,0 +1,62 @@
+{
+  "experiment_name": "lora_fingerprint_resolution_reasoning_v2",
+  "seed": 20260812,
+  "models": {
+    "qwen": {
+      "model_id": "Qwen/Qwen3-8B",
+      "adaptation_datasets": ["gsm8k", "math"],
+      "thinking_mode": "disabled"
+    },
+    "llama": {
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "adaptation_datasets": ["gsm8k", "math"]
+    }
+  },
+  "reasoning_sources": {
+    "gsm8k": {
+      "dataset_id": "openai/gsm8k",
+      "train_data_file": "reasoning.jsonl",
+      "adapter_dir_name": "reasoning",
+      "reuse_legacy_reasoning_adapter": true
+    },
+    "math": {
+      "dataset_id": "EleutherAI/hendrycks_math",
+      "train_data_file": "math.jsonl",
+      "adapter_dir_name": "math_reasoning",
+      "reuse_legacy_reasoning_adapter": false
+    }
+  },
+  "training": {
+    "max_examples_per_direction": 1200,
+    "max_seq_length": 512,
+    "num_train_epochs": 1.0,
+    "learning_rate": 0.0002,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.0,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": "all-linear"
+  },
+  "adapter_strengths": [0.0, 0.05, 0.10, 0.20, 0.40, 0.60, 0.80, 1.0],
+  "generation": {
+    "replicates": 1,
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "max_new_tokens": 2048,
+    "batch_size": 16,
+    "system_prompt": null,
+    "matched_sampling_seed_across_strengths": false
+  },
+  "evaluation": {
+    "datasets": ["D1", "D2", "D3", "D4"],
+    "expected_rows_per_dataset": 200
+  },
+  "output": {
+    "checkpoint_file": "reasoning_only_v2_generations.jsonl",
+    "summary_file": "reasoning_only_v2_generations_all.csv",
+    "export_dir": "reasoning_only_outputs_v2"
+  }
+}
