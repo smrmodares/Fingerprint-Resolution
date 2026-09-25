@@ -27,7 +27,3 @@ Each code directory contains its own usage notes and requirements. API keys are 
 ```bash
 python Code/attribution/make_tables.py
 ```
-
-## Provenance and limitations
-
-The source project contains additional experiments not part of this package. The results here were computed by the v2 code in that project. Moving the historical paraphrase/embedding transport to OpenRouter preserves the transformation, feature and classifier procedures, but any newly requested paid responses can differ from the historical provider's cached responses. The original five-fold aggregate tables are preserved in `Results/`; the historical transformed-text and paraphrase cache is not part of this package.
