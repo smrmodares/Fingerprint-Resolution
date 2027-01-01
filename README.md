@@ -1,6 +1,6 @@
 # Fingerprint Resolution
 
-Code and experiment layout accompanying the ICLR submission. The classification protocol here is the source project's **Experiment 1 v2**. Its saved five-fold estimates are in [`Results/`](Results/README.md). The earlier Experiment 1 implementation appears only as the imported `exp1` feature and cross-validation library used by v2.
+Code and experiment layout accompanying this paper. The classification protocol here is the source project's **Experiment 1 v2**. Its saved five-fold estimates are in [`Results/`](Results/README.md). The earlier Experiment 1 implementation appears only as the imported `exp1` feature and cross-validation library used by v2.
 
 ## Layout
 
