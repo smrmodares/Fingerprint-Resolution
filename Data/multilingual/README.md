@@ -1,7 +1,6 @@
 # Multilingual generation data
 
-This directory contains the Persian (`fa`) and Chinese (`zh`) CSVs from
-`smrmodares/Fingerprint/multilingual experiment/data`:
+This directory contains the Persian (`fa`) and Chinese (`zh`) CSV files used in the multilingual experiments.
 
 | Source | Destination | Files |
 | --- | --- | ---: |
